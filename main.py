@@ -142,6 +142,8 @@ def get_variations_summary(customer_id: str, month: int, year: int):
 
 import uvicorn
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
     print("--- Starting FastAPI Server ---")
     uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True)
